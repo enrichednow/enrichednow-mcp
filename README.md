@@ -1,6 +1,7 @@
 # EnrichedNow MCP server
 
 [![EnrichedNow MCP connector](https://glama.ai/mcp/connectors/io.github.enrichednow/enrichednow/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.enrichednow/enrichednow)
+[![M8ven Score](https://m8ven.ai/badge/mcp/enrichednow-enrichednow-mcp-fedd29?v=9c17a0d76d6d4cef4fe612bb4f3c9991)](https://m8ven.ai/mcp/enrichednow-enrichednow-mcp-fedd29?s=readme)
 
 <img src="assets/logo.png" alt="EnrichedNow" width="96" align="right">
 
